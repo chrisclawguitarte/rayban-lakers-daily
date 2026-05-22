@@ -1,0 +1,22 @@
+{
+  "name": "rayban-lakers-daily",
+  "version": "1.0.0",
+  "description": "A daily Lakers affirmation web app for Meta Ray-Ban Display glasses.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node scripts/check.js",
+    "favicon": "node scripts/make-favicon.js"
+  },
+  "keywords": [
+    "meta-ray-ban-display",
+    "lakers",
+    "affirmations",
+    "github-pages"
+  ],
+  "author": "Chris Guitarte",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "playwright": "^1.55.1"
+  }
+}

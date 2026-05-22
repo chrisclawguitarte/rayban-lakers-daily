@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=600, height=600, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <title>Lakers Daily</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="app" class="display-shell">
+      <main class="daily-card" aria-label="Lakers daily affirmation">
+        <section class="top-row" aria-label="Daily status">
+          <div class="status-chip" id="date-label">TODAY</div>
+          <div class="status-chip status-chip--count" id="day-count">DAY 001</div>
+        </section>
+
+        <section class="hero-zone" aria-live="polite">
+          <div class="court-mark" aria-hidden="true">
+            <div class="court-ring"></div>
+            <div class="court-lane"></div>
+          </div>
+          <div class="era-pill" id="era-label">LAKERS</div>
+          <h1 id="entry-title">Lakers Daily</h1>
+          <p class="moment-copy" id="moment-copy">Loading today's affirmation.</p>
+        </section>
+
+        <section class="affirmation-zone" aria-label="Affirmation">
+          <div class="section-label">AFFIRMATION</div>
+          <p id="affirmation-copy">I show up ready for the next right play.</p>
+        </section>
+
+        <section class="player-row" aria-label="Inspiration source">
+          <span id="player-label">Inspired by Lakers history</span>
+          <span id="lens-label">POISE</span>
+        </section>
+
+        <nav class="control-bar" aria-label="Daily controls">
+          <button class="focusable control" type="button" data-action="prev" data-preferred-focus>PREV</button>
+          <button class="focusable control" type="button" data-action="today">TODAY</button>
+          <button class="focusable control" type="button" data-action="next">NEXT</button>
+          <button class="focusable control" type="button" data-action="random">RANDOM</button>
+        </nav>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
+
